@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Analytics Dashboard</title>
+
+<style>
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Segoe UI;
+    margin:0;
+}
+
+.container{
+    padding:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+}
+
+.chart{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+img{
+    width:100%;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 Analytics Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Records</h3>
+<h1>{{ records }}</h1>
+</div>
+
+<div class="card">
+<h3>Null Values</h3>
+<h1>{{ nulls }}</h1>
+</div>
+
+<div class="card">
+<h3>Duplicates</h3>
+<h1>{{ duplicates }}</h1>
+</div>
+
+<div class="card">
+<h3>Data Quality</h3>
+<h1>{{ quality }}%</h1>
+</div>
+
+</div>
+
+<div class="chart">
+
+<h2>Generated ETL Chart</h2>
+
+<img src="/static/chart.png">
+
+</div>
+
+</div>
+
+</body>
+
+</html>

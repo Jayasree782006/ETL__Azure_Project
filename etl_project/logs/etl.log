@@ -1,0 +1,226 @@
+2026-06-13 15:29:04,749 - INFO - ETL Pipeline Started
+2026-06-13 15:29:04,749 - INFO - Extraction Started
+2026-06-13 15:29:04,764 - INFO - Extraction Completed Successfully
+2026-06-13 15:29:04,820 - INFO - Report Generation Started
+2026-06-13 15:29:04,826 - INFO - HTML Report Generated
+2026-06-13 15:29:06,355 - INFO - PNG Chart Generated
+2026-06-13 15:29:06,355 - INFO - Report Generation Completed Successfully
+2026-06-13 15:29:06,356 - INFO - ETL Pipeline Completed
+2026-06-13 15:32:30,923 - INFO - ETL Pipeline Started
+2026-06-13 15:32:30,923 - INFO - Extraction Started
+2026-06-13 15:32:30,937 - INFO - Extraction Completed Successfully
+2026-06-13 15:32:30,937 - INFO - Transformation Started
+2026-06-13 15:32:30,946 - INFO - Transformation Completed Successfully
+2026-06-13 15:32:30,952 - INFO - Validation Started
+2026-06-13 15:32:30,954 - INFO - Data Validation Passed
+2026-06-13 15:32:30,955 - INFO - Validation Completed Successfully
+2026-06-13 15:32:30,955 - INFO - Loading Started
+2026-06-13 15:32:31,004 - INFO - Loading Completed Successfully
+2026-06-13 15:32:31,004 - INFO - Report Generation Started
+2026-06-13 15:32:31,008 - INFO - HTML Report Generated
+2026-06-13 15:32:31,585 - INFO - PNG Chart Generated
+2026-06-13 15:32:31,585 - INFO - Report Generation Completed Successfully
+2026-06-13 15:32:31,586 - INFO - ETL Pipeline Completed
+2026-06-15 13:55:56,650 - INFO - ETL Pipeline Started
+2026-06-15 13:55:56,656 - INFO - Extraction Started
+2026-06-15 13:55:56,729 - INFO - Extraction Completed Successfully
+2026-06-15 13:55:56,729 - INFO - Transformation Started
+2026-06-15 13:55:56,736 - INFO - Transformation Completed Successfully
+2026-06-15 13:55:56,736 - INFO - Validation Started
+2026-06-15 13:55:56,762 - INFO - Data Validation Passed
+2026-06-15 13:55:56,762 - INFO - Validation Completed Successfully
+2026-06-15 13:55:56,762 - INFO - Loading Started
+2026-06-15 13:55:56,850 - INFO - Loading Completed Successfully
+2026-06-15 13:55:56,850 - INFO - Report Generation Started
+2026-06-15 13:55:56,861 - INFO - HTML Report Generated
+2026-06-15 13:56:00,085 - INFO - PNG Chart Generated
+2026-06-15 13:56:00,085 - INFO - Report Generation Completed Successfully
+2026-06-15 13:56:06,224 - INFO - ETL Pipeline Completed
+2026-06-15 14:43:57,871 - INFO - ETL Pipeline Started
+2026-06-15 14:43:57,872 - INFO - Extraction Started
+2026-06-15 14:43:57,953 - INFO - Extraction Completed Successfully
+2026-06-15 14:43:57,954 - INFO - Transformation Started
+2026-06-15 14:43:57,965 - INFO - Transformation Completed Successfully
+2026-06-15 14:43:57,965 - INFO - Validation Started
+2026-06-15 14:43:57,969 - INFO - Data Validation Passed
+2026-06-15 14:43:57,969 - INFO - Validation Completed Successfully
+2026-06-15 14:43:57,969 - INFO - Loading Started
+2026-06-15 14:43:58,067 - INFO - Loading Completed Successfully
+2026-06-15 14:43:58,068 - INFO - Report Generation Started
+2026-06-15 14:43:58,083 - INFO - HTML Report Generated
+2026-06-15 14:44:00,000 - INFO - PNG Chart Generated
+2026-06-15 14:44:00,000 - INFO - Report Generation Completed Successfully
+2026-06-15 14:44:05,810 - INFO - ETL Pipeline Completed
+2026-06-15 14:44:23,888 - INFO - ETL Pipeline Started
+2026-06-15 14:44:23,889 - INFO - Extraction Started
+2026-06-15 14:44:23,910 - INFO - Extraction Completed Successfully
+2026-06-15 14:44:23,910 - INFO - Transformation Started
+2026-06-15 14:44:23,924 - INFO - Transformation Completed Successfully
+2026-06-15 14:44:23,925 - INFO - Validation Started
+2026-06-15 14:44:23,930 - INFO - Data Validation Passed
+2026-06-15 14:44:23,930 - INFO - Validation Completed Successfully
+2026-06-15 14:44:23,930 - INFO - Loading Started
+2026-06-15 14:44:24,007 - INFO - Loading Completed Successfully
+2026-06-15 14:44:24,007 - INFO - Report Generation Started
+2026-06-15 14:44:24,013 - INFO - HTML Report Generated
+2026-06-15 14:44:24,548 - INFO - PNG Chart Generated
+2026-06-15 14:44:24,548 - INFO - Report Generation Completed Successfully
+2026-06-15 14:44:29,668 - INFO - ETL Pipeline Completed
+2026-06-15 14:52:18,668 - INFO - ETL Pipeline Started
+2026-06-15 14:52:18,669 - INFO - Extraction Started
+2026-06-15 14:52:18,679 - INFO - Extraction Completed Successfully
+2026-06-15 14:52:18,680 - INFO - Transformation Started
+2026-06-15 14:52:18,685 - INFO - Transformation Completed Successfully
+2026-06-15 14:52:18,685 - INFO - Validation Started
+2026-06-15 14:52:18,688 - INFO - Data Validation Passed
+2026-06-15 14:52:18,688 - INFO - Validation Completed Successfully
+2026-06-15 14:52:18,688 - INFO - Loading Started
+2026-06-15 14:52:18,751 - INFO - Loading Completed Successfully
+2026-06-15 14:52:18,751 - INFO - Report Generation Started
+2026-06-15 14:52:18,756 - INFO - HTML Report Generated
+2026-06-15 14:52:19,264 - INFO - PNG Chart Generated
+2026-06-15 14:52:19,264 - INFO - Report Generation Completed Successfully
+2026-06-15 14:52:24,697 - INFO - ETL Pipeline Completed
+2026-06-15 15:16:48,498 - INFO - ETL Pipeline Started
+2026-06-15 15:16:48,504 - INFO - Extraction Started
+2026-06-15 15:16:48,529 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-15 15:16:49,679 - INFO - ETL Pipeline Started
+2026-06-15 15:16:49,679 - INFO - Extraction Started
+2026-06-15 15:16:49,684 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-15 15:17:27,384 - INFO - ETL Pipeline Started
+2026-06-15 15:17:27,385 - INFO - Extraction Started
+2026-06-15 15:17:27,390 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-15 15:17:37,614 - INFO - ETL Pipeline Started
+2026-06-15 15:17:37,615 - INFO - Extraction Started
+2026-06-15 15:17:37,620 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-15 15:17:40,357 - INFO - ETL Pipeline Started
+2026-06-15 15:17:40,358 - INFO - Extraction Started
+2026-06-15 15:17:40,365 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 13:58:22,996 - INFO - ETL Pipeline Started
+2026-06-16 13:58:23,003 - INFO - Extraction Started
+2026-06-16 13:58:23,045 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 13:58:28,269 - INFO - ETL Pipeline Started
+2026-06-16 13:58:28,269 - INFO - Extraction Started
+2026-06-16 13:58:28,272 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 13:59:32,001 - INFO - ETL Pipeline Started
+2026-06-16 13:59:32,002 - INFO - Extraction Started
+2026-06-16 13:59:32,006 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 14:07:53,367 - INFO - ETL Pipeline Started
+2026-06-16 14:07:53,368 - INFO - Extraction Started
+2026-06-16 14:07:53,377 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 15:00:44,450 - INFO - ETL Pipeline Started
+2026-06-16 15:00:44,461 - INFO - Extraction Started
+2026-06-16 15:02:29,154 - INFO - ETL Pipeline Started
+2026-06-16 15:02:29,154 - INFO - Extraction Started
+2026-06-16 15:02:29,177 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 15:02:35,207 - INFO - ETL Pipeline Started
+2026-06-16 15:02:35,208 - INFO - Extraction Started
+2026-06-16 15:02:35,212 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-16 15:30:18,458 - INFO - ETL Pipeline Started
+2026-06-16 15:30:18,469 - INFO - Extraction Started
+2026-06-16 15:30:18,615 - INFO - Extraction Completed Successfully
+2026-06-16 15:30:18,616 - INFO - Transformation Started
+2026-06-16 15:30:18,626 - INFO - Transformation Completed Successfully
+2026-06-16 15:30:18,626 - INFO - Validation Started
+2026-06-16 15:30:18,654 - INFO - Data Validation Passed
+2026-06-16 15:30:18,654 - INFO - Validation Completed Successfully
+2026-06-16 15:30:18,655 - INFO - Loading Started
+2026-06-16 15:30:18,775 - INFO - Loading Completed Successfully
+2026-06-16 15:30:18,776 - INFO - Report Generation Started
+2026-06-16 15:30:18,804 - INFO - HTML Report Generated
+2026-06-16 15:30:22,089 - INFO - PNG Chart Generated
+2026-06-16 15:30:22,090 - INFO - Report Generation Completed Successfully
+2026-06-16 15:30:27,895 - INFO - ETL Pipeline Completed
+2026-06-16 15:38:26,179 - INFO - ETL Pipeline Started
+2026-06-16 15:38:26,185 - INFO - Extraction Started
+2026-06-16 15:38:26,225 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-24 09:42:15,068 - INFO - ETL Pipeline Started
+2026-06-24 09:42:15,074 - INFO - Extraction Started
+2026-06-24 09:42:15,117 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-24 09:42:19,251 - INFO - ETL Pipeline Started
+2026-06-24 09:42:19,252 - INFO - Extraction Started
+2026-06-24 09:42:19,260 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-24 09:43:55,350 - INFO - ETL Pipeline Started
+2026-06-24 09:43:55,350 - INFO - Extraction Started
+2026-06-24 09:43:55,383 - INFO - Extraction Completed Successfully
+2026-06-24 09:43:55,384 - INFO - Transformation Started
+2026-06-24 09:43:55,389 - INFO - Transformation Completed Successfully
+2026-06-24 09:43:55,389 - INFO - Validation Started
+2026-06-24 09:43:55,391 - INFO - Data Validation Passed
+2026-06-24 09:43:55,391 - INFO - Validation Completed Successfully
+2026-06-24 09:43:55,391 - INFO - Loading Started
+2026-06-24 09:43:55,463 - INFO - Loading Completed Successfully
+2026-06-24 09:43:55,463 - INFO - Report Generation Started
+2026-06-24 09:43:55,476 - INFO - HTML Report Generated
+2026-06-24 09:43:58,597 - INFO - PNG Chart Generated
+2026-06-24 09:43:58,597 - INFO - Report Generation Completed Successfully
+2026-06-24 09:44:03,752 - INFO - ETL Pipeline Completed
+2026-06-24 09:50:53,128 - INFO - ETL Pipeline Started
+2026-06-24 09:50:53,134 - INFO - Extraction Started
+2026-06-24 09:50:53,245 - INFO - Extraction Completed Successfully
+2026-06-24 09:50:53,246 - INFO - Transformation Started
+2026-06-24 09:50:53,257 - INFO - Transformation Completed Successfully
+2026-06-24 09:50:53,258 - INFO - Validation Started
+2026-06-24 09:50:53,289 - INFO - Data Validation Passed
+2026-06-24 09:50:53,290 - INFO - Validation Completed Successfully
+2026-06-24 09:50:53,290 - INFO - Loading Started
+2026-06-24 09:50:53,434 - INFO - Loading Completed Successfully
+2026-06-24 09:50:53,435 - INFO - Report Generation Started
+2026-06-24 09:50:53,444 - INFO - HTML Report Generated
+2026-06-24 09:50:54,774 - INFO - PNG Chart Generated
+2026-06-24 09:50:54,775 - INFO - Report Generation Completed Successfully
+2026-06-24 09:50:59,919 - INFO - ETL Pipeline Completed
+2026-06-24 09:52:14,417 - INFO - ETL Pipeline Started
+2026-06-24 09:52:14,417 - INFO - Extraction Started
+2026-06-24 09:52:14,427 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-24 10:00:31,048 - INFO - ETL Pipeline Started
+2026-06-24 10:00:31,050 - INFO - Extraction Started
+2026-06-24 10:00:31,111 - INFO - Extraction Completed Successfully
+2026-06-24 10:00:31,111 - INFO - Transformation Started
+2026-06-24 10:00:31,117 - INFO - Transformation Completed Successfully
+2026-06-24 10:00:31,118 - INFO - Validation Started
+2026-06-24 10:00:31,135 - INFO - Data Validation Passed
+2026-06-24 10:00:31,136 - INFO - Validation Completed Successfully
+2026-06-24 10:00:31,136 - INFO - Loading Started
+2026-06-24 10:00:31,224 - INFO - Loading Completed Successfully
+2026-06-24 10:00:31,225 - INFO - Report Generation Started
+2026-06-24 10:00:31,234 - INFO - HTML Report Generated
+2026-06-24 10:00:33,436 - INFO - PNG Chart Generated
+2026-06-24 10:00:33,437 - INFO - Report Generation Completed Successfully
+2026-06-24 10:00:38,654 - INFO - ETL Pipeline Completed
+2026-06-24 10:01:26,048 - INFO - ETL Pipeline Started
+2026-06-24 10:01:26,048 - INFO - Extraction Started
+2026-06-24 10:01:26,054 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-24 10:07:50,430 - INFO - ETL Pipeline Started
+2026-06-24 10:07:50,431 - INFO - Extraction Started
+2026-06-24 10:07:50,446 - INFO - Extraction Completed Successfully
+2026-06-24 10:07:50,447 - INFO - Transformation Started
+2026-06-24 10:07:50,454 - INFO - Transformation Completed Successfully
+2026-06-24 10:07:50,454 - INFO - Validation Started
+2026-06-24 10:07:50,456 - INFO - Data Validation Passed
+2026-06-24 10:07:50,457 - INFO - Validation Completed Successfully
+2026-06-24 10:07:50,457 - INFO - Loading Started
+2026-06-24 10:07:50,539 - INFO - Loading Completed Successfully
+2026-06-24 10:07:50,540 - INFO - Report Generation Started
+2026-06-24 10:07:50,549 - INFO - HTML Report Generated
+2026-06-24 10:07:50,918 - INFO - PNG Chart Generated
+2026-06-24 10:07:50,918 - INFO - Report Generation Completed Successfully
+2026-06-24 10:07:56,574 - INFO - ETL Pipeline Completed
+2026-06-24 10:08:48,675 - INFO - ETL Pipeline Started
+2026-06-24 10:08:48,675 - INFO - Extraction Started
+2026-06-24 10:08:48,679 - ERROR - Extraction Failed : 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-06-24 10:31:51,537 - INFO - ETL Pipeline Started
+2026-06-24 10:31:51,545 - INFO - Extraction Started
+2026-06-24 10:31:51,607 - INFO - Extraction Completed Successfully
+2026-06-24 10:31:51,607 - INFO - Transformation Started
+2026-06-24 10:31:51,612 - INFO - Transformation Completed Successfully
+2026-06-24 10:31:51,613 - INFO - Validation Started
+2026-06-24 10:31:51,634 - INFO - Data Validation Passed
+2026-06-24 10:31:51,634 - INFO - Validation Completed Successfully
+2026-06-24 10:31:51,635 - INFO - Loading Started
+2026-06-24 10:31:51,733 - INFO - Loading Completed Successfully
+2026-06-24 10:31:51,734 - INFO - Report Generation Started
+2026-06-24 10:31:51,743 - INFO - HTML Report Generated
+2026-06-24 10:31:52,808 - INFO - PNG Chart Generated
+2026-06-24 10:31:52,808 - INFO - Report Generation Completed Successfully
+2026-06-24 10:31:58,146 - INFO - ETL Pipeline Completed
